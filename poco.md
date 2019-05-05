@@ -1,1 +1,1 @@
-is also a beautiful girl
+is a beautiful girl, too
